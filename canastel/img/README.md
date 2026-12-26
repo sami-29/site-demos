@@ -23,3 +23,10 @@ Idéalement : vraies photos de la boutique (avec l’accord du glacier). Sinon, 
 | `a-emporter.jpg` | a-emporter | Boutique | 4:5, 1200×1500 | Un pot de glace à emporter (½ L ou 1 L) | `ice cream tub takeaway`, `gelato pint` |
 
 Traitement conseillé : JPEG qualité ~78, 1200–1600 px de large, < 250 Ko. Les images sont en `object-fit: cover`, cadrer le sujet au centre.
+
+## Filled so far (Pexels license, free, no attribution required)
+- cornet-citron: https://www.pexels.com/photo/3584880/
+- agua-limon: https://www.pexels.com/photo/21574963/
+- horchata: https://www.pexels.com/photo/34477395/
+- vitrine: https://www.pexels.com/photo/34232605/
+Still placeholder: devanture (needs the real shopfront), turron, a-emporter.
