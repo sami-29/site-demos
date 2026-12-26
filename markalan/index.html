@@ -242,7 +242,7 @@ html:not(.js) .progress{display:none}
 .motion .avis h2 .w{opacity:var(--o,1)}
 .avis-foot{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 2rem;margin-top:clamp(2rem,5vw,3.5rem)}
 .avis-foot small{color:var(--bone-2);font-size:.9rem;max-width:40ch}
-.avis blockquote{margin:clamp(2.5rem,6vw,4rem) 0 0;max-width:40rem;font:500 clamp(1.4rem,2.4vw,1.9rem)/1.35 var(--display);color:var(--bone)}
+.avis blockquote p{margin:0}.avis blockquote .src{font:400 .95rem/1.4 var(--sans,system-ui);color:var(--bone);opacity:.8;margin-top:1rem}.avis blockquote{margin:clamp(2.5rem,6vw,4rem) 0 0;max-width:40rem;font:500 clamp(1.4rem,2.4vw,1.9rem)/1.35 var(--display);color:var(--bone)}
 
 /* ── Venir (bleu nuit) ─────────────────── */
 .venir{background:var(--navy);padding-bottom:clamp(4rem,9vw,7rem);--hair:rgba(241,233,220,.18)}
@@ -363,7 +363,7 @@ footer p{margin:0}
         </div>
         <p class="proof"><b>5,0</b>
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7L12 17.3 5.7 21.2l1.7-7L2 9.5l7.1-.6z"/></svg>
-          <span>sur Planity, plus de 500&nbsp;avis clients</span></p>
+          <span>sur Planity, 567&nbsp;avis clients</span></p>
       </div>
     </div>
   </section>
@@ -400,23 +400,23 @@ footer p{margin:0}
     <ul class="menu">
       <li><a class="row" href="https://www.planity.com/markalan-06000-nice">
         <h3>Le forfait Markalan</h3>
-        <p class="desc">Un forfait complet pour l’homme, pour une occasion ou simplement pour se faire plaisir.</p>
-        <span class="price">dès 80&nbsp;€</span>
+        <p class="desc">Un forfait complet pour l’homme qui se veut impeccable et détendu. 1&nbsp;h&nbsp;30.</p>
+        <span class="price">100&nbsp;€</span>
       </a></li>
       <li><a class="row" href="https://www.planity.com/markalan-06000-nice">
-        <h3>Coiffure femme</h3>
-        <p class="desc"><span class="ph">[Prestations femme à reprendre de la page Planity]</span></p>
-        <span class="price"><span class="ph">[tarif]</span></span>
+        <h3>Coupe femme</h3>
+        <p class="desc">Shampoing adapté, soin et massage, coupe et brushing. Du mi-long à l’extra-long.</p>
+        <span class="price">59 – 89&nbsp;€</span>
       </a></li>
       <li><a class="row" href="https://www.planity.com/markalan-06000-nice">
         <h3>Coupe homme</h3>
-        <p class="desc"><span class="ph">[Détail de la coupe homme à reprendre de Planity]</span></p>
-        <span class="price"><span class="ph">[tarif]</span></span>
+        <p class="desc">Fading, taper, burst, mullet&nbsp;: coupe d’entretien ou transformation, shampoing et massage inclus.</p>
+        <span class="price">33 – 49&nbsp;€</span>
       </a></li>
       <li><a class="row" href="https://www.planity.com/markalan-06000-nice">
-        <h3>Barbe</h3>
-        <p class="desc"><span class="ph">[Taille, rasage, soin : à confirmer]</span></p>
-        <span class="price"><span class="ph">[tarif]</span></span>
+        <h3>Couleur &amp; balayage</h3>
+        <p class="desc">Coloration 90&nbsp;% naturelle, balayage flash ou complet, patine et soin inclus.</p>
+        <span class="price">dès 80&nbsp;€</span>
       </a></li>
     </ul>
     <p class="note">Tarifs et disponibilités en temps réel sur <a href="https://www.planity.com/markalan-06000-nice">la page Planity du salon</a>.</p>
@@ -425,53 +425,53 @@ footer p{margin:0}
   <section class="salon pad" id="salon" aria-labelledby="t-salon">
     <div class="salon-head">
       <h2 id="t-salon">Chic et raffiné, <span>au cœur de Nice.</span></h2>
-      <p><span class="ph">[Quelques lignes sur l’équipe et l’esprit du salon, avec vos mots.]</span></p>
+      <p>Ici, chaque rendez-vous est entièrement privatisé&nbsp;: vous êtes seul(e) avec Alan, le gérant, dans un cadre calme et élégant. Coupe, couleur, barbe, rasage traditionnel, soins et modelages&nbsp;: votre instant beauté et bien-être.</p>
     </div>
     <!-- Emplacements photo : déposer les fichiers dans img/ (voir img/README.md). Tant qu’un fichier manque,
          un motif génératif (canvas) le remplace, sans icône d’image cassée. -->
     <!-- Ajouter ici le nom de chaque photo déposée dans img/ (séparés par des espaces), ex. data-photos="interior-wide facade".
          Seules les photos listées sont chargées : aucune requête vers un fichier absent. -->
-    <div class="shots" data-photos="">
+    <div class="shots" data-photos="interior-wide barber-at-work coiffure-femme beard-detail facade tools">
       <figure class="shot empty shot--wide" data-seed="3">
         <canvas aria-hidden="true"></canvas>
-        <img data-src="img/interior-wide.jpg" data-photo="interior-wide" alt="" data-alt="Le salon Markalan, vue d’ensemble" width="1600" height="1000" decoding="async">
-        <figcaption>Le salon <span class="todo">photo à venir</span></figcaption>
+        <img data-src="img/interior-wide.jpg" data-photo="interior-wide" alt="" data-alt="Le salon Markalan&nbsp;: fauteuil barbier, bac et papier peint géométrique" width="1600" height="1000" decoding="async">
+        <figcaption>Le salon</figcaption>
       </figure>
       <figure class="shot empty shot--tall" data-seed="7">
         <canvas aria-hidden="true"></canvas>
-        <img data-src="img/barber-at-work.jpg" data-photo="barber-at-work" alt="" data-alt="Une coupe homme en cours au fauteuil" width="1200" height="1500" decoding="async">
-        <figcaption>La coupe <span class="todo">photo à venir</span></figcaption>
+        <img data-src="img/barber-at-work.jpg" data-photo="barber-at-work" alt="" data-alt="Le poste barbier, tondeuse dorée et enseigne The Barbershop Salon" width="1200" height="1500" decoding="async">
+        <figcaption>Le poste barbier</figcaption>
       </figure>
       <figure class="shot empty shot--tall" data-seed="11">
         <canvas aria-hidden="true"></canvas>
-        <img data-src="img/coiffure-femme.jpg" data-photo="coiffure-femme" alt="" data-alt="Une coiffure femme terminée, vue de dos" width="1200" height="1500" decoding="async">
-        <figcaption>Coiffure femme <span class="todo">photo à venir</span></figcaption>
+        <img data-src="img/coiffure-femme.jpg" data-photo="coiffure-femme" alt="" data-alt="Le bac à shampoing, murs noirs et terracotta, plantes suspendues" width="1200" height="1500" decoding="async">
+        <figcaption>Le bac</figcaption>
       </figure>
       <figure class="shot empty shot--sq" data-seed="19">
         <canvas aria-hidden="true"></canvas>
-        <img data-src="img/beard-detail.jpg" data-photo="beard-detail" alt="" data-alt="Taille de barbe au rasoir, en gros plan" width="1200" height="1200" decoding="async">
-        <figcaption>La barbe <span class="todo">photo à venir</span></figcaption>
+        <img data-src="img/beard-detail.jpg" data-photo="beard-detail" alt="" data-alt="Tondeuse dorée, peigne et blaireau dans une malle de barbier" width="1200" height="1200" decoding="async">
+        <figcaption>Le kit</figcaption>
       </figure>
       <figure class="shot empty shot--sq" data-seed="23">
         <canvas aria-hidden="true"></canvas>
-        <img data-src="img/facade.jpg" data-photo="facade" alt="" data-alt="La devanture de Markalan, 21 avenue du Maréchal Foch" width="1200" height="1200" decoding="async">
-        <figcaption>La devanture <span class="todo">photo à venir</span></figcaption>
+        <img data-src="img/facade.jpg" data-photo="facade" alt="" data-alt="La carte du salon&nbsp;: Markalan, ton instant beauté et bien-être" width="1200" height="1200" decoding="async">
+        <figcaption>21, av. Foch</figcaption>
       </figure>
       <figure class="shot empty shot--sq" data-seed="29">
         <canvas aria-hidden="true"></canvas>
-        <img data-src="img/tools.jpg" data-photo="tools" alt="" data-alt="Ciseaux, peignes et rasoir sur le plan de travail" width="1200" height="1200" decoding="async">
-        <figcaption>Les outils <span class="todo">photo à venir</span></figcaption>
+        <img data-src="img/tools.jpg" data-photo="tools" alt="" data-alt="La cabine de soins et de modelage, papier peint bambou" width="1200" height="1200" decoding="async">
+        <figcaption>La cabine</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="avis pad" id="avis" aria-labelledby="t-avis">
-    <h2 id="t-avis" class="lightup">Noté <em>5,0&nbsp;sur&nbsp;5</em> par plus de 500 clients sur Planity.</h2>
+    <h2 id="t-avis" class="lightup">Noté <em>5,0&nbsp;sur&nbsp;5</em> par 567 clients sur Planity.</h2>
     <div class="avis-foot">
       <a class="btn btn-line" href="https://www.planity.com/markalan-06000-nice"><span>Lire les avis sur Planity</span></a>
       <small>Note et nombre d’avis relevés sur la page Planity du salon en décembre 2026.</small>
     </div>
-    <blockquote><span class="ph">[Un avis client choisi par le salon, avec le prénom de son auteur]</span></blockquote>
+    <blockquote><p>«&nbsp;La meilleure coupe de cheveux que j’aie eue de toute ma vie, et j’ai 68 ans. Monsieur Alan est un vrai maître&nbsp;!&nbsp;»</p><p class="src">Avis Planity, décembre 2026</p></blockquote>
   </section>
 
   <section class="venir bevel pad" id="venir" aria-labelledby="t-venir">
@@ -493,11 +493,11 @@ footer p{margin:0}
         <tbody>
           <tr data-day="1"><th scope="row">Lundi</th><td>Fermé</td></tr>
           <tr data-day="2"><th scope="row">Mardi</th><td>10h – 19h</td></tr>
-          <tr data-day="3"><th scope="row">Mercredi</th><td><span class="ph">[à confirmer]</span></td></tr>
-          <tr data-day="4"><th scope="row">Jeudi</th><td><span class="ph">[à confirmer]</span></td></tr>
-          <tr data-day="5"><th scope="row">Vendredi</th><td><span class="ph">[à confirmer]</span></td></tr>
-          <tr data-day="6"><th scope="row">Samedi</th><td><span class="ph">[à confirmer]</span></td></tr>
-          <tr data-day="0"><th scope="row">Dimanche</th><td><span class="ph">[à confirmer]</span></td></tr>
+          <tr data-day="3"><th scope="row">Mercredi</th><td>10h – 19h</td></tr>
+          <tr data-day="4"><th scope="row">Jeudi</th><td>10h – 19h</td></tr>
+          <tr data-day="5"><th scope="row">Vendredi</th><td>10h – 19h</td></tr>
+          <tr data-day="6"><th scope="row">Samedi</th><td>10h – 17h</td></tr>
+          <tr data-day="0"><th scope="row">Dimanche</th><td>Fermé</td></tr>
         </tbody>
       </table>
     </div>
@@ -516,7 +516,7 @@ footer p{margin:0}
       <a class="logo" href="#">Markalan</a>
       <p style="margin-top:.5rem">Salon de coiffure mixte · 21 avenue du Maréchal Foch, 06000 Nice</p>
     </div>
-    <p class="demo-note">Maquette proposée par Sami Bentaleb · <a href="https://samibentaleb.com">samibentaleb.com</a></p>
+    <p class="demo-note">Photos et tarifs issus de la page Planity du salon · Maquette proposée par Sami Bentaleb · <a href="https://samibentaleb.com">samibentaleb.com</a></p>
   </div>
 </footer>
 
